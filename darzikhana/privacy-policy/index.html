@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy – DarziKhana</title>
+  <meta name="description" content="Privacy policy for the DarziKhana tailor measurement app for Android.">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="crumb"><a href="../../">Makkaji Apps</a> › DarziKhana</div>
+      <h1>Privacy Policy</h1>
+      <p>DarziKhana · Effective 30 December 2026</p>
+    </div>
+  </header>
+
+  <main>
+    <p>
+      This policy explains what information the <strong>DarziKhana</strong> Android app
+      (package <code>com.makkaji.darzikhana</code>, "the app") handles, and why. The app is
+      published by Mahammadi Makkajiwala ("we", "us").
+    </p>
+
+    <div class="card">
+      <strong>In short:</strong> DarziKhana is a shop book for tailors. The customers, measurements,
+      orders and payments you enter are saved on your phone and backed up to your own private space in our cloud
+      database, under the Google account you sign in with, so you can restore it on a new phone. Nobody
+      else can read it, and we never sell it. The app is free and shows banner ads from Google AdMob (see below).
+    </div>
+
+    <h2>Information you enter</h2>
+    <p>
+      You may enter your customers' names, mobile numbers, notebook (khata) numbers, notes, family
+      members' names and their body measurements and style choices, and your shop's name and phone
+      number. You may also enter orders (what to stitch, for whom, delivery dates, prices and notes),
+      payments received from customers, the shop's expenses (amount, category, date and a note), how much
+      cloth a customer brought, your shop's UPI ID, and the names, mobile numbers and wages of the karigar
+      (workers) who stitch for you. This is your business record: you decide what to enter, and you can edit or delete any
+      of it in the app at any time.
+    </p>
+    <p>
+      It is saved in the app's private storage on your phone and in your cloud backup (below). It is not
+      included in Android's own device backup. The app has no camera, photo, contacts,
+      microphone or location permission.
+    </p>
+    <p>
+      <strong>Pick from contacts:</strong> when you add a customer you may tap the contacts button to
+      fill in a phone number. Android opens its own contact picker and gives the app only the one
+      contact you choose (its name and number); the app cannot read your address book.
+    </p>
+    <p>
+      If you are a tailor entering details about your customers, please make sure they are happy for
+      you to keep their measurements and number, as you would in a paper notebook.
+    </p>
+
+    <h2>Sign-in and cloud backup</h2>
+    <p>
+      The app asks you to sign in with Google when you first open it. It uses
+      <strong>Firebase Authentication</strong> to sign you in with your Google account (we receive your
+      name, email address and a user ID), and <strong>Cloud Firestore</strong> to store a copy of your
+      notebook (customers, measurements, garments, orders, payments, expenses and karigar) and your shop's name,
+      phone, measuring unit and UPI ID under that user ID. Security rules allow
+      only your signed-in account, and the helper phones you add (below), to read or write it.
+      Data is encrypted in transit and at rest by Google Cloud.
+    </p>
+    <p>
+      You can sign out at any time in Settings: the app first finishes backing up, then removes your
+      notebook from the phone; it comes back when you sign in again. <strong>Settings › Delete account
+      &amp; all data</strong> permanently deletes your cloud copy, your shop details and your sign-in from
+      our servers, and the notebook from the phone. You can also email us to ask for deletion.
+    </p>
+    <h3>Shop phones (helpers)</h3>
+    <p>
+      If you choose <em>Settings › Shop phones › Add a phone</em>, the app creates a one-time join code
+      that is stored in our database for at most 24 hours. A helper who types it on their own phone,
+      signed in with their own Google account, can then read and write your shop's notebook (not your
+      shop's details or helper list). Their name and email address are stored in your shop's helper list
+      so you can see who has access; you can remove a helper at any time, and a helper can leave. The
+      code is deleted once used. Removing a helper or leaving deletes no shop data.
+    </p>
+    <p>
+      <em>Save backup to a file</em> creates a file in a place you choose (for example Google Drive or a
+      chat). That file contains your notebook; keep it somewhere safe.
+    </p>
+    <p>
+      <em>Order slip PDF</em>, <em>measurement PDF</em> and <em>Export everything to Excel</em> create
+      files on your phone from your own data. A PDF is shared only to the app you pick; the Excel file is
+      saved where you choose. They are not sent to us.
+    </p>
+
+    <h2>Third-party services</h2>
+
+    <h3>Firebase Cloud Messaging (announcements)</h3>
+    <p>
+      The app may receive occasional announcements, including those sent to users of the Dawoodi Bohras
+      One app, and news about DarziKhana. To deliver them, Firebase creates a message token for the app
+      installation. We do not link this token to any person. Turn announcements off in the app's
+      Settings, or in Android Settings › Apps › DarziKhana › Notifications. See the
+      <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.
+    </p>
+
+    <h3>Google AdMob (ads)</h3>
+    <p>
+      DarziKhana is free and shows banner ads from <strong>Google AdMob</strong>. To show, limit and
+      measure ads and to prevent fraud, the Google Mobile Ads SDK may collect your device's
+      <strong>advertising ID</strong>, IP address, device and app information, and how you interact with
+      ads. Ads never receive your notebook: customers, measurements, orders and payments are not
+      shared with AdMob. In the EEA, UK and Switzerland, Google asks for your consent before personalised
+      ads; you can change your choice in <em>Settings › Privacy › Ad privacy choices</em>. Anywhere, you
+      can reset or delete your advertising ID in Android Settings › Privacy › Ads. Ads start only after
+      you agree to the terms. See
+      <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.
+    </p>
+
+    <h3>Firebase Crashlytics (crash reports)</h3>
+    <p>
+      If the app crashes, Firebase Crashlytics sends a crash report so we can fix the problem. A report
+      contains the error details, device model, Android version, app version and an installation
+      identifier. It does not contain your customers or measurements. Crash reports are kept for 90 days.
+      Crash reports are sent only after you agree to the terms.
+    </p>
+
+    <h3>Google Play</h3>
+    <ul>
+      <li>In-app review may once ask you to rate the app. Google handles the review; we only see what is posted publicly.</li>
+      <li>In-app updates checks Google Play for a newer version of the app.</li>
+    </ul>
+
+    <h3>Reminders and app lock (on your phone only)</h3>
+    <p>
+      The morning reminder is worked out on your phone from your orders and shown as a local
+      notification; nothing is sent to a server for it. Turn it off in Settings › Reminders.
+    </p>
+    <p>
+      <em>App lock</em> (optional) uses Android's own fingerprint, face or screen-lock prompt. The app never
+      sees or stores your fingerprint, face or PIN; Android only tells it whether unlocking succeeded.
+    </p>
+
+    <h3>UPI payment links</h3>
+    <p>
+      If you enter your shop's UPI ID, messages, slips and PDFs with money due include a "Pay by UPI"
+      QR code and a link to <code>makkaji.github.io/darzikhana/pay/</code>. That page only reads your
+      UPI ID, shop name, amount and order number from the link itself and opens the customer's UPI app;
+      it stores nothing, uses no cookies and loads nothing from other sites. Payments go directly from
+      the customer's UPI app to your account: DarziKhana never sees or handles money or bank details.
+    </p>
+
+    <h3>Receipt printer</h3>
+    <p>
+      If you set up a Bluetooth receipt printer, Android asks for the <em>Nearby devices</em>
+      permission. The app uses it only to list printers already paired with your phone and to send the
+      slip or piece tags to the one you choose. It does not scan for or record other devices, and the
+      printer's name and address are kept only on your phone.
+    </p>
+
+    <h3>Home screen widget</h3>
+    <p>
+      If you add the DarziKhana widget, it shows today's and late orders (order number, customer name
+      and garments) on your home screen, worked out on the phone. When app lock is on, the widget shows
+      only the counts, not names.
+    </p>
+
+    <h3>WhatsApp and sharing</h3>
+    <p>
+      When you tap <em>Send on WhatsApp</em>, <em>Share</em>, or send an order slip, ready message,
+      payment reminder or work list, the app hands the text or file to WhatsApp or the
+      app you pick. What happens next is governed by that app's own privacy policy.
+    </p>
+
+    <h2>⚠️ Data loss</h2>
+    <p>
+      DarziKhana is provided free and "as is". You are responsible for your own data. We are not
+      responsible for any loss, deletion or change of customers, measurements, orders, payments,
+      expenses, karigar records or other data, however it happens: deleted or changed by you or a helper
+      phone, by signing out, deleting your account or leaving a shop, uninstalling, a lost or reset phone,
+      a sync problem, an outage or error of Google or Firebase, or a bug, error or update in DarziKhana,
+      including a mistake by the developer. Save a backup file (Settings › Account &amp; backup) or export
+      to Excel regularly to keep anything important. Nor are we responsible for UPI payments: they go
+      directly between your customer's bank and yours. The app asks you to agree to this, and to the
+      terms of use, before first use.
+    </p>
+
+    <h2>Permissions</h2>
+    <table>
+      <tr><th>Permission</th><th>Why it's needed</th></tr>
+      <tr><td>Internet</td><td>Cloud backup, sign-in, ads, announcements and crash reports</td></tr>
+      <tr><td>Advertising ID (AD_ID, ad services)</td><td>Added by the Google Mobile Ads SDK to show and measure ads</td></tr>
+      <tr><td>Notifications</td><td>Morning order reminders and announcements (optional; Android asks first)</td></tr>
+      <tr><td>Biometric / fingerprint</td><td>App lock, only if you turn it on</td></tr>
+      <tr><td>Nearby devices (Bluetooth)</td><td>Printing to a paired receipt printer, only if you set one up (Android asks first)</td></tr>
+      <tr><td>Run at startup, foreground service</td><td>Added by Android's WorkManager so the morning reminder keeps its time after a restart</td></tr>
+      <tr><td>Wake lock, network state</td><td>Added by the Firebase libraries for their own use</td></tr>
+    </table>
+
+    <h2>What we don't do</h2>
+    <ul>
+      <li>We don't sell or share your data, and we don't look at your notebook.</li>
+      <li>We don't put any of your notebook into ads, and we don't use the advertising ID ourselves (only Google's ad SDK does, as above).</li>
+      <li>We don't collect contacts, photos or location. (A contact you pick yourself fills one phone number, nothing more.)</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>
+      DarziKhana is a business tool for tailors and is not directed at children.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      We may update this policy when the app changes. The date at the top shows when it was last
+      updated.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions about this policy, or a deletion request? Email
+      <a href="mailto:makkaji09ce16@gmail.com">makkaji09ce16@gmail.com</a>.
+    </p>
+  </main>
+
+  <footer>© 2026 Makkaji Apps · <a href="../../">All apps</a></footer>
+</body>
+</html>

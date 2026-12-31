@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Pay by UPI – DarziKhana</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #F4F1EA; color: #1F2A27;
+      min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    .card { width: 100%; max-width: 380px; background: #fff; border-radius: 20px; padding: 28px 24px; text-align: center;
+      box-shadow: 0 10px 30px rgba(11, 93, 75, .12); }
+    .mark { width: 52px; height: 52px; border-radius: 14px; background: #0B5D4B; color: #D9B45A; font-size: 26px;
+      display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; }
+    .to { font-size: 14px; color: #5B6B66; margin: 0; }
+    .shop { font-size: 20px; font-weight: 700; margin: 4px 0 18px; word-break: break-word; }
+    .amount { font-size: 40px; font-weight: 800; color: #0B5D4B; margin: 0; }
+    .note { font-size: 14px; color: #5B6B66; margin: 6px 0 22px; word-break: break-word; }
+    .pay { display: block; width: 100%; padding: 16px; border-radius: 14px; background: #0B5D4B; color: #fff; font-size: 18px;
+      font-weight: 700; text-decoration: none; }
+    .pay:active { background: #08473A; }
+    .id { margin: 18px 0 0; font-size: 14px; color: #5B6B66; }
+    .id code { font-size: 15px; color: #1F2A27; background: #F4F1EA; padding: 3px 8px; border-radius: 6px; word-break: break-all; }
+    button.copy { margin-left: 6px; border: 1px solid #C9D3CF; background: #fff; border-radius: 8px; padding: 4px 10px; font-size: 13px; }
+    .help { font-size: 13px; color: #74827D; margin-top: 20px; line-height: 1.5; }
+    .error h1 { font-size: 20px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div id="ok" hidden>
+      <div class="mark" aria-hidden="true">₹</div>
+      <p class="to">Pay to</p>
+      <p class="shop" id="shop"></p>
+      <p class="amount" id="amount"></p>
+      <p class="note" id="note"></p>
+      <a class="pay" id="pay" href="#">Pay with a UPI app</a>
+      <p class="id">UPI ID: <code id="upi"></code><button class="copy" id="copy" type="button">Copy</button></p>
+      <p class="help">The button opens Google Pay, PhonePe, Paytm, BHIM or your bank's UPI app with the details
+        filled in. Check the name before you pay. On a computer, open this link on your phone instead.</p>
+    </div>
+    <div id="bad" class="error" hidden>
+      <div class="mark" aria-hidden="true">₹</div>
+      <h1>This payment link is not complete</h1>
+      <p class="help">Please ask the shop to send the link again.</p>
+    </div>
+  </main>
+  <script>
+    // Reads pa (UPI ID), pn (payee), am (amount), tn (note) from the address; nothing is sent anywhere.
+    (function () {
+      var q = new URLSearchParams(location.search);
+      var pa = (q.get("pa") || "").trim();
+      var pn = (q.get("pn") || "").trim().slice(0, 40);
+      var am = (q.get("am") || "").trim();
+      var tn = (q.get("tn") || "").trim().slice(0, 50);
+      var validId = /^[A-Za-z0-9._-]{2,256}@[A-Za-z][A-Za-z0-9.]{1,63}$/.test(pa);
+      var validAmount = am === "" || /^\d{1,7}(\.\d{1,2})?$/.test(am);
+      if (!validId || !validAmount) { document.getElementById("bad").hidden = false; return; }
+
+      function enc(s) { return encodeURIComponent(s); }
+      var link = "upi://pay?pa=" + enc(pa).replace(/%40/g, "@");
+      if (pn) link += "&pn=" + enc(pn);
+      if (am && Number(am) > 0) link += "&am=" + Number(am).toFixed(2);
+      link += "&cu=INR";
+      if (tn) link += "&tn=" + enc(tn);
+
+      document.getElementById("shop").textContent = pn || pa;
+      document.getElementById("amount").textContent = am && Number(am) > 0
+        ? "₹" + Number(am).toLocaleString("en-IN", { maximumFractionDigits: 2 }) : "Any amount";
+      document.getElementById("note").textContent = tn;
+      document.getElementById("upi").textContent = pa;
+      document.getElementById("pay").href = link;
+      document.getElementById("copy").addEventListener("click", function () {
+        var b = this;
+        if (navigator.clipboard) navigator.clipboard.writeText(pa).then(function () { b.textContent = "Copied"; });
+      });
+      document.getElementById("ok").hidden = false;
+    })();
+  </script>
+</body>
+</html>
