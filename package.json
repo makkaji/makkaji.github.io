@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "tailwindcss -i assets/src/style.css -o assets/style.css --minify"
+    "build": "tailwindcss -i assets/src/style.css -o assets/style.css --minify && node scripts/stamp.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.1.0",
