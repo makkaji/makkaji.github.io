@@ -4,48 +4,121 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Makkaji Apps</title>
-  <meta name="description" content="Android apps for the Dawoodi Bohra community by Makkaji Apps.">
+  <meta name="description" content="Simple, private Android apps by Makkaji Apps, for the Dawoodi Bohra community and for everyday work.">
+  <meta name="theme-color" content="#075b43">
+  <link rel="icon" href="assets/icons/dawoodibohrasone.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-  <header>
-    <div class="wrap">
-      <h1>Makkaji Apps</h1>
-      <p>Android apps for the Dawoodi Bohra community.</p>
+<body class="home">
+  <header class="relative overflow-hidden bg-gradient-to-br from-brand-700 via-brand-800 to-brand-950 px-4 pt-14 pb-28 text-cream">
+    <div class="pointer-events-none absolute -top-32 -right-24 size-96 rounded-full bg-gold/20 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-40 -left-24 size-96 rounded-full bg-brand-300/10 blur-3xl"></div>
+    <div class="relative mx-auto max-w-5xl">
+      <p class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-sm text-cream ring-1 ring-white/15">
+        <span class="size-2 rounded-full bg-gold"></span> Android apps
+      </p>
+      <h1 class="mt-5 text-4xl font-bold tracking-tight text-white sm:text-5xl">Makkaji Apps</h1>
+      <p class="mt-3 max-w-xl text-lg text-cream/85">
+        Simple, private apps for the Dawoodi Bohra community and for everyday work. No sign-up needed, and your data stays on your phone.
+      </p>
+      <a href="https://play.google.com/store/apps/developer?id=Mahammadi+Asagaribhai+Makkajiwala"
+         class="mt-7 inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 font-semibold text-brand-950 no-underline shadow-lg shadow-black/20 transition hover:bg-cream">
+        <svg class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+        All our apps on Google Play
+      </a>
     </div>
   </header>
 
-  <main>
-    <ul class="apps">
-      <li class="card">
-        <h3>Dawoodi Bohra Daily Duas</h3>
-        <p class="muted">Dua E Kamil and other daily duas with audio, PDF and bookmarks.</p>
-        <a href="https://play.google.com/store/apps/details?id=com.makkaji.dua_e_kamil">Get it on Google Play</a>
-        · <a href="dua-e-kamil/privacy-policy/">Privacy policy</a>
+  <main class="relative mx-auto -mt-16 max-w-5xl px-4 pb-16">
+    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+      <li class="group flex flex-col rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-900/10 dark:border-white/10 dark:bg-brand-900">
+        <div class="flex items-center gap-4">
+          <img src="assets/icons/dawoodibohrasone.png" alt="" width="64" height="64" class="size-16 rounded-2xl shadow-md ring-1 ring-black/5">
+          <div>
+            <h2 class="text-lg font-semibold leading-snug">DawoodiBohrasOne</h2>
+            <p class="text-sm text-brand-600 dark:text-brand-300">Community</p>
+          </div>
+        </div>
+        <p class="mt-4 flex-1 text-stone-600 dark:text-stone-300">Misri calendar, Miqaats, Namaz times, Qibla, Tasbeeh, Ghari, Sadaqa and an audio library.</p>
+        <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+          <a href="https://play.google.com/store/apps/details?id=com.makkaji.dawoodibohrasone" class="inline-flex items-center gap-2 rounded-full bg-brand-700 px-4 py-2 text-sm font-semibold text-white no-underline transition hover:bg-brand-800 dark:bg-brand-300 dark:text-brand-950 dark:hover:bg-brand-100">
+            <svg class="size-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Google Play
+          </a>
+          <a href="dawoodibohrasone/privacy-policy/" class="text-sm">Privacy policy</a>
+          <a href="dawoodibohrasone/delete-data/" class="text-sm">Delete data</a>
+        </div>
       </li>
-      <li class="card">
-        <h3>DawoodiBohrasOne</h3>
-        <p class="muted">Misri calendar, Miqaats, Namaz times, Qibla, Tasbeeh, Ghari, Sadaqa and an audio library.</p>
-        <a href="dawoodibohrasone/privacy-policy/">Privacy policy</a>
+
+      <li class="group flex flex-col rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-900/10 dark:border-white/10 dark:bg-brand-900">
+        <div class="flex items-center gap-4">
+          <img src="assets/icons/dua-e-kamil.png" alt="" width="64" height="64" class="size-16 rounded-2xl shadow-md ring-1 ring-black/5">
+          <div>
+            <h2 class="text-lg font-semibold leading-snug">Dawoodi Bohra Daily Duas</h2>
+            <p class="text-sm text-brand-600 dark:text-brand-300">Duas</p>
+          </div>
+        </div>
+        <p class="mt-4 flex-1 text-stone-600 dark:text-stone-300">Dua E Kamil and other daily duas with audio, PDF and bookmarks.</p>
+        <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+          <a href="https://play.google.com/store/apps/details?id=com.makkaji.dua_e_kamil" class="inline-flex items-center gap-2 rounded-full bg-brand-700 px-4 py-2 text-sm font-semibold text-white no-underline transition hover:bg-brand-800 dark:bg-brand-300 dark:text-brand-950 dark:hover:bg-brand-100">
+            <svg class="size-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Google Play
+          </a>
+          <a href="dua-e-kamil/privacy-policy/" class="text-sm">Privacy policy</a>
+        </div>
       </li>
-      <li>
-        <h3>Dawoodi Bohras One Kids</h3>
-        <p class="muted">A 3D game for children: build the masjids and rozas piece by piece, then walk through them.</p>
-        <a href="dawoodibohrasonekids/privacy-policy/">Privacy policy</a>
+
+      <li class="group flex flex-col rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-900/10 dark:border-white/10 dark:bg-brand-900">
+        <div class="flex items-center gap-4">
+          <img src="assets/icons/dawoodibohrasonekids.png" alt="" width="64" height="64" class="size-16 rounded-2xl shadow-md ring-1 ring-black/5">
+          <div>
+            <h2 class="text-lg font-semibold leading-snug">Dawoodi Bohras One Kids</h2>
+            <p class="text-sm text-brand-600 dark:text-brand-300">Kids game</p>
+          </div>
+        </div>
+        <p class="mt-4 flex-1 text-stone-600 dark:text-stone-300">A 3D game for children: build the masjids and rozas piece by piece, then walk through them.</p>
+        <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+          <a href="https://play.google.com/store/apps/details?id=com.makkaji.dawoodibohrasonekids" class="inline-flex items-center gap-2 rounded-full bg-brand-700 px-4 py-2 text-sm font-semibold text-white no-underline transition hover:bg-brand-800 dark:bg-brand-300 dark:text-brand-950 dark:hover:bg-brand-100">
+            <svg class="size-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>Google Play
+          </a>
+          <a href="dawoodibohrasonekids/privacy-policy/" class="text-sm">Privacy policy</a>
+        </div>
       </li>
-      <li>
-        <h3>DarziKhana</h3>
-        <p class="muted">The tailor's shop book: every customer's measurements, searchable, backed up and ready to send on WhatsApp.</p>
-        <a href="darzikhana/privacy-policy/">Privacy policy</a>
+
+      <li class="group flex flex-col rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-900/10 dark:border-white/10 dark:bg-brand-900">
+        <div class="flex items-center gap-4">
+          <img src="assets/icons/banupdf.png" alt="" width="64" height="64" class="size-16 rounded-2xl shadow-md ring-1 ring-black/5">
+          <div>
+            <h2 class="text-lg font-semibold leading-snug">BanuPDF</h2>
+            <p class="text-sm text-brand-600 dark:text-brand-300">PDF reader &amp; scanner</p>
+          </div>
+        </div>
+        <p class="mt-4 flex-1 text-stone-600 dark:text-stone-300">Read, scan, sign and fix PDFs. Opens fast, remembers your page, and your files never leave your phone.</p>
+        <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+          <span class="inline-flex items-center rounded-full bg-amber-100 px-4 py-2 text-sm font-semibold text-amber-900 dark:bg-gold/15 dark:text-cream">Coming soon</span>
+          <a href="banupdf/privacy-policy/" class="text-sm">Privacy policy</a>
+        </div>
       </li>
-      <li>
-        <h3>BanuPDF</h3>
-        <p class="muted">Read, scan and fix PDFs: opens fast, remembers your page, and your files never leave your phone.</p>
-        <a href="banupdf/privacy-policy/">Privacy policy</a>
+
+      <li class="group flex flex-col rounded-3xl border border-stone-200 bg-white p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-xl hover:shadow-brand-900/10 dark:border-white/10 dark:bg-brand-900">
+        <div class="flex items-center gap-4">
+          <img src="assets/icons/darzikhana.png" alt="" width="64" height="64" class="size-16 rounded-2xl shadow-md ring-1 ring-black/5">
+          <div>
+            <h2 class="text-lg font-semibold leading-snug">DarziKhana</h2>
+            <p class="text-sm text-brand-600 dark:text-brand-300">For tailors</p>
+          </div>
+        </div>
+        <p class="mt-4 flex-1 text-stone-600 dark:text-stone-300">The tailor's shop book: every customer's measurements, searchable, backed up and ready to send.</p>
+        <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+          <span class="inline-flex items-center rounded-full bg-amber-100 px-4 py-2 text-sm font-semibold text-amber-900 dark:bg-gold/15 dark:text-cream">Coming soon</span>
+          <a href="darzikhana/privacy-policy/" class="text-sm">Privacy policy</a>
+        </div>
       </li>
+
     </ul>
   </main>
 
-  <footer>© 2026 Makkaji Apps</footer>
+  <footer class="mx-auto max-w-5xl px-4 pb-12 text-center text-sm text-stone-500 dark:text-stone-400">
+    © 2026 Makkaji Apps · <a href="mailto:makkaji09ce16@gmail.com">makkaji09ce16@gmail.com</a>
+  </footer>
 </body>
 </html>

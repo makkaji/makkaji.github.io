@@ -1,0 +1,2 @@
+# GitHub Pages: don't publish the build tooling.
+exclude: [package.json, package-lock.json, node_modules, assets/src]
